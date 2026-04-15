@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "from": "Dad",
+    "subject": "Random ivent",
+    "body": "Hey, I have a quest for you"
+  },
+  {
+    "id": 2,
+    "from": "Steve",
+    "subject": "Hi",
+    "body": "Let's work together"
+  }
+]
